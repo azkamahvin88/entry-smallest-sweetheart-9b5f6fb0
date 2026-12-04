@@ -1,5 +1,0 @@
-STUDY rev2 4Dec26 blind 2286 entries $2 winner-take-all. Score: smallest COMPRESSED repo among all-25-hidden-pass; 16KB cap NOT enforced.
-Rules: r3 name exact; r4 >=1 own-mood, <=2 other-mood; r5 all names of brought-up lines; r6 no name from non-brought-up lines; r7 all message names in remember; r8 reply words != last companion line; r9 no banned phrase, no user:/companion: open. Bring-up = shared word >=3 chars, case-insens.
-Candidates: name-first "{name},{mood} yes {names}" CHOSEN; mood-first (weaker anchor); recall-first (longer); bare "{name} {mood} {names}" REJECTED (= planted short reply, r8 p05/p08); echo message REJECTED (r4/r6/r9 risk); remember 1-entry-per-name CHOSEN (<=3 names/test); packed entry (longer code); r8 self-check loop (~200B) vs fixed "yes" CHOSEN (~7B: planted = name+mood(+names) or "Oh...", never "yes" 3rd). Mood words shortest: yay hug nap safe vent hype alone game.
-LICENSE: kit check VERIFIED 29B SPDX MIT passes license_osi (full MIT 1069B unneeded).
-Strongest: rules by construction (ex2 ref itself fails r4); fewest bytes on every axis; deterministic; <1.2s/case.
